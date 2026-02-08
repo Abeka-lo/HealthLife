@@ -1,0 +1,282 @@
+body{
+    margin:0%;
+    background-color: #f4f9f6;
+    font-style:arial,sans-serif;
+}
+
+header{
+    background-color: #3abc73;
+    color:white;
+    padding: 15px;
+    text-align: center;
+}
+nav a{
+    color:white;
+    margin:0 10px ;
+    padding:20px ;
+    text-decoration: none;
+
+}
+nav a:hover{
+    text-decoration: underline;
+    color: #b2f3ce;
+}
+.hero{
+    background-color: #e6f5ec;
+    text-align: center;
+    padding: 40px 20px;
+    text-size-adjust: inherit;
+}
+.hero h2{
+    margin-bottom: 10px;
+}
+.hero button{
+    padding:10px 20px;
+    background-color: #3abc73;
+    color: white;
+    border:none;
+    border-radius: 5px;
+
+}
+.products{
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    column-gap: 50px;
+    flex-wrap: wrap;
+    
+}
+.product-card{
+    background-color: #3abc73;
+    display: flex;
+    width:200px;
+    margin:15px;
+    padding:20px;
+    border-radius:8px ;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+    
+
+}
+.product-card button{
+    background-color: #3abc73;
+    color: white;
+    border:none;
+    padding:8px 12px;
+    border-radius: 5px;
+
+}
+.product-card img{
+    width:192px;
+    height:192px;
+    margin-bottom: 10px;
+}
+.popular-section{
+    text-align: center;
+
+}
+.HLP{
+    width: 2px;
+    height:2px;
+}
+shop-container {
+    padding: 40px;
+    max-width: 1100px;
+    margin: auto;
+    
+}
+
+.shop-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.shop-header h2 {
+    font-size: 26px;
+}
+
+.shop-header select {
+    padding: 8px 12px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+
+
+.shop-page {
+    padding: 40px;
+}
+
+.shop-title {
+    display: flex;
+    justify-content:space-between;
+    margin-bottom: 20px;
+}
+
+.shop-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.shop-item {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.shop-item a {
+    display: inline-block;
+    margin-top: 10px;
+    background: #4f7f63;
+    color: white;
+    padding: 8px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.note {
+    font-size: 14px;
+    color: #666;
+}
+.nav{
+    padding: 40px;
+}
+
+
+.prescription-page {
+    max-width: 500px;
+    margin: 50px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+.prescription-page h2 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.prescription-form label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.prescription-form input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+}
+
+.prescription-form button {
+    margin-top: 20px;
+    width: 100%;
+    background: #4f7f63;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.note {
+    font-size: 13px;
+    color: #555;
+    margin-top: 15px;
+    text-align: center;
+    }
+    
+
+.cart-page {
+    max-width: 600px;
+    margin: 50px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+.cart-page h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.cart-items {
+    margin-bottom: 20px;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.cart-summary p {
+    display: flex;
+    justify-content: space-between;
+    margin: 8px 0;
+}
+
+.checkout-form {
+    margin-top: 25px;
+}
+
+.checkout-form h3 {
+    margin-bottom: 10px;
+}
+
+.checkout-form input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.checkout-form button {
+    width: 100%;
+    padding: 12px;
+    background: #4f7f63;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+.about-page {
+    max-width: 700px;
+    margin: 50px auto;
+    background:#ffffff;
+    padding: 35px;
+    border-radius: 8px;
+}
+
+.about-page h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.about-page h3 {
+    margin-top: 25px;
+    margin-bottom: 8px;
+}
+
+.about-page p {
+    line-height: 1.6;
+    margin-bottom: 10px;
+    color: #444;
+}
+button:hover{
+    color: #268d53;
+    
+
+}
